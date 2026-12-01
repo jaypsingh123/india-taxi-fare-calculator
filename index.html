@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A free, open-source India taxi fare calculator. Estimate fares by distance, vehicle, trip type and optional charges.">
+<meta name="theme-color" content="#103B66"><title>India Taxi Fare Calculator</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="./"><span class="brand-mark">J</span><span><strong>India Taxi Fare Calculator</strong><small>Open-source fare estimator</small></span></a><a class="header-link" href="https://cabs.journeyio.in/" target="_blank" rel="noopener noreferrer">Journeyio Cabs</a></header>
+<main class="container">
+<section class="intro"><p class="eyebrow">FREE • OPEN SOURCE • NO API KEY</p><h1>Estimate your taxi fare</h1><p class="intro-copy">Calculate an indicative taxi fare using trip distance, vehicle type and optional charges. Change the sample rates to match your local market.</p></section>
+<section class="calculator" aria-labelledby="calculator-title">
+<div class="section-heading"><div><p class="eyebrow">FARE ESTIMATOR</p><h2 id="calculator-title">Your trip details</h2></div><span class="pill">India</span></div>
+<form id="fare-form"><div class="field-grid">
+<label class="field"><span>Trip distance (km)</span><input id="distance" type="number" min="1" max="10000" step="0.1" value="100" required></label>
+<label class="field"><span>Vehicle</span><select id="vehicle"><option value="sedan">Sedan</option><option value="ertiga">Maruti Ertiga</option><option value="rumion">Toyota Rumion</option><option value="carens">Kia Carens</option><option value="crysta">Innova Crysta</option><option value="hycross">Innova Hycross</option><option value="custom">Custom vehicle / rate</option></select></label>
+<label class="field"><span>Trip type</span><select id="trip-type"><option value="one-way">One way</option><option value="round-trip">Round trip</option></select></label>
+<label class="field"><span>Rate per km (₹)</span><input id="rate" type="number" min="0" max="10000" step="0.5" value="13" required></label>
+<label class="field"><span>Extra charges (₹)</span><input id="extras" type="number" min="0" max="1000000" step="1" value="0"><small>For tolls, parking, driver allowance or other fees.</small></label>
+<label class="field"><span>Currency</span><select id="currency"><option value="INR">Indian Rupee (₹)</option></select></label>
+</div><div class="actions"><button class="primary-button" type="submit">Calculate fare</button><button class="text-button" type="reset" id="reset-button">Reset</button></div></form>
+<div class="result" aria-live="polite"><div><span class="result-label">Estimated total fare</span><strong id="total">₹1,300</strong></div><div class="breakdown"><p><span>Billable distance</span><strong id="billable-distance">100 km</strong></p><p><span>Distance fare</span><strong id="distance-fare">₹1,300</strong></p><p><span>Extra charges</span><strong id="extra-total">₹0</strong></p></div><p class="disclaimer">This is an estimate, not a confirmed quote. Actual fares depend on operator terms, route, minimum-kilometre rules, waiting time, taxes and applicable charges. Confirm the final price with the taxi operator before booking.</p></div>
+</section>
+<section class="info-grid"><article class="info-card"><span class="info-icon">01</span><h3>Enter distance</h3><p>Use the actual road distance for the route. This calculator does not fetch map distances.</p></article><article class="info-card"><span class="info-icon">02</span><h3>Choose a vehicle</h3><p>Select a vehicle category. The sample rate is editable and is not a market-wide tariff.</p></article><article class="info-card"><span class="info-icon">03</span><h3>Review the estimate</h3><p>Choose one-way or round-trip and add extra charges to see an indicative total.</p></article></section>
+<section class="project-note"><h2>About this project</h2><p>This independent open-source calculator is maintained as a practical example for learning and adapting taxi-fare estimation. It is not affiliated with any government transport authority.</p><p>Created by <a href="https://cabs.journeyio.in/" target="_blank" rel="noopener noreferrer">Journeyio Cabs</a>.</p></section>
+</main><footer><span>India Taxi Fare Calculator</span><span>Open-source project • MIT License</span></footer><script src="app.js"></script>
+</body></html>
